@@ -10,12 +10,6 @@ import "os"
 import "net/rpc"
 import "net/http"
 
-//ion@LAPTOP-LLD1AKEK:/$ cd mnt/d/code/intern/ds/src/main
-//ion@LAPTOP-LLD1AKEK:/mnt/d/code/intern/ds/src/main$ export GOROOT=/usr/local/go
-//ion@LAPTOP-LLD1AKEK:/mnt/d/code/intern/ds/src/main$ export GOPATH=$HOME/go
-//ion@LAPTOP-LLD1AKEK:/mnt/d/code/intern/ds/src/main$ export PATH=$PATH:/usr/local/go/bin
-//ion@LAPTOP-LLD1AKEK:/mnt/d/code/intern/ds/src/main$ source ~/.bashrc
-
 type Coordinator struct {
 	// Your definitions here.
 	coordinatorLock sync.Mutex
